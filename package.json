@@ -1,0 +1,17 @@
+{
+  "name": "hauwei-mall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "hauwei mall project",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx serve static-images -p 8888",
+    "dev": "npx serve static-images -p 8888",
+    "test": "echo \"No tests\" && exit 0",
+    "build": "echo \"No build step\""
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}

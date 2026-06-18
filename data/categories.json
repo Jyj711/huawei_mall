@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "手机",
+    "description": "手机及配件",
+    "items": [
+      { "id": 101, "name": "Mate X", "price": 9999 },
+      { "id": 102, "name": "P60 Pro", "price": 6499 }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "平板",
+    "description": "平板电脑与手写笔",
+    "items": [
+      { "id": 201, "name": "MatePad 11", "price": 2599 },
+      { "id": 202, "name": "MatePad Pro", "price": 3699 }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "笔记本",
+    "description": "笔记本电脑与商务本",
+    "items": [
+      { "id": 301, "name": "MateBook X Pro", "price": 9999 },
+      { "id": 302, "name": "MateBook D 14", "price": 4099 }
+    ]
+  }
+]

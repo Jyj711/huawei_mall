@@ -1,0 +1,1377 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2b$10$jP/NEGzuaOToJhvrITccJu6IJp9gaE/2xdU8vuKSFtEs40HIGMUTK",
+      "email": "admin@huawei.com",
+      "created_at": "2026-06-18T08:00:00.000Z"
+    },
+    {
+      "id": 1781700894030,
+      "username": "testuser3",
+      "password": "$2b$10$3JyXPAn3EyiTTdRKuK/2reTf0UfaEd7yocrd3RZrAQ.lraADFAElG",
+      "email": "test@test.com",
+      "created_at": "2026-06-17T12:54:54.030Z"
+    },
+    {
+      "id": 1781741297735,
+      "username": "123",
+      "password": "$2b$10$zyf5FcmrfVVbjnaAYoK24uVaNcQSjvuXo8HFEH81DELqj9U3otzQC",
+      "email": "",
+      "created_at": "2026-06-18T00:08:17.735Z"
+    },
+    {
+      "id": 1781743263240,
+      "username": "testuser5",
+      "password": "$2b$10$JKUKVdcc0Jgw4ll5cVSUSeDpikmL0O4E9afQaT2YdGFxLq.nUMKmi",
+      "created_at": "2026-06-18T00:41:03.240Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "手机",
+      "icon": "/goods/428_428_00ADDBB12522603D4B061E09B32ED29B.png",
+      "parent_id": null,
+      "children": [
+        {
+          "id": 7,
+          "name": "Mate系列",
+          "icon": "/goods/428_428_00ADDBB12522603D4B061E09B32ED29B.png",
+          "parent_id": 1
+        },
+        {
+          "id": 8,
+          "name": "P系列",
+          "icon": "/goods/428_428_AAFB1761022F1FDF8526142986FDE5BD.png",
+          "parent_id": 1
+        },
+        {
+          "id": 9,
+          "name": "nova系列",
+          "icon": "/goods/428_428_B6563E16A22FD3AEF60D57DCA8A2C935.png",
+          "parent_id": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "笔记本",
+      "icon": "/goods/428_428_64C58FB8D8288D251CB84FEF30871DF0.png",
+      "parent_id": null,
+      "children": []
+    },
+    {
+      "id": 3,
+      "name": "平板",
+      "icon": "/goods/428_428_79286A7E45BAFD1B6B8D18CE78939547.png",
+      "parent_id": null,
+      "children": []
+    },
+    {
+      "id": 4,
+      "name": "穿戴",
+      "icon": "/goods/428_428_162FFD53E0BD9BD021125F5296A50DC2.png",
+      "parent_id": null,
+      "children": []
+    },
+    {
+      "id": 5,
+      "name": "耳机",
+      "icon": "/goods/428_428_1FC1B9C90B41EF17B297D24D07D91C8F.png",
+      "parent_id": null,
+      "children": []
+    },
+    {
+      "id": 6,
+      "name": "配件",
+      "icon": "/goods/428_428_4F0A5425DF2168590152D5FCBB16BBBC.png",
+      "parent_id": null,
+      "children": []
+    },
+    {
+      "id": 7,
+      "name": "Mate系列",
+      "icon": "/goods/428_428_00ADDBB12522603D4B061E09B32ED29B.png",
+      "parent_id": 1
+    },
+    {
+      "id": 8,
+      "name": "P系列",
+      "icon": "/goods/428_428_AAFB1761022F1FDF8526142986FDE5BD.png",
+      "parent_id": 1
+    },
+    {
+      "id": 9,
+      "name": "nova系列",
+      "icon": "/goods/428_428_B6563E16A22FD3AEF60D57DCA8A2C935.png",
+      "parent_id": 1
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "HUAWEI Mate 70",
+      "subtitle": "麒麟9010芯片，超高速通信",
+      "price": 6999,
+      "original_price": 7499,
+      "image": "/goods/428_428_00ADDBB12522603D4B061E09B32ED29B.png",
+      "category_id": 1,
+      "series": "Mate系列",
+      "sales": 12588,
+      "rating": 4.9,
+      "stock": 492,
+      "description": "华为Mate 70系列搭载麒麟9010芯片，支持超高速通信，带来极致性能体验。"
+    },
+    {
+      "id": 2,
+      "title": "HUAWEI Mate 70 Pro",
+      "subtitle": "卫星通话，超高速通信",
+      "price": 8999,
+      "original_price": 9499,
+      "image": "/goods/428_428_AAFB1761022F1FDF8526142986FDE5BD.png",
+      "category_id": 1,
+      "series": "Mate系列",
+      "sales": 8921,
+      "rating": 4.9,
+      "stock": 299,
+      "description": "华为Mate 70 Pro支持卫星通话，让你随时随地保持连接。"
+    },
+    {
+      "id": 3,
+      "title": "HUAWEI Pura 80",
+      "subtitle": "超高速通信，超感知影像",
+      "price": 5999,
+      "original_price": 6499,
+      "image": "/goods/428_428_B6563E16A22FD3AEF60D57DCA8A2C935.png",
+      "category_id": 1,
+      "series": "P系列",
+      "sales": 15682,
+      "rating": 4.8,
+      "stock": 798,
+      "description": "华为Pura 80系列，超感知影像系统，记录每一个精彩瞬间。"
+    },
+    {
+      "id": 4,
+      "title": "HUAWEI nova 16",
+      "subtitle": "前置6000万超广角人像",
+      "price": 2499,
+      "original_price": 2799,
+      "image": "/goods/428_428_C42771B009616C47F5D965927253D340.png",
+      "category_id": 1,
+      "series": "nova系列",
+      "sales": 23450,
+      "rating": 4.7,
+      "stock": 1000,
+      "description": "华为nova 16，6000万前置超广角人像镜头，自拍更美。"
+    },
+    {
+      "id": 5,
+      "title": "HUAWEI MateBook 16s",
+      "subtitle": "3.2K触控屏，轻薄便携",
+      "price": 7999,
+      "original_price": 8499,
+      "image": "/goods/428_428_64C58FB8D8288D251CB84FEF30871DF0.png",
+      "category_id": 2,
+      "series": "MateBook",
+      "sales": 6780,
+      "rating": 4.8,
+      "stock": 400,
+      "description": "华为MateBook 16s，3.2K触控屏，轻薄便携，办公首选。"
+    },
+    {
+      "id": 6,
+      "title": "HUAWEI MatePad Pro 12.2",
+      "subtitle": "生产力平板，轻办公首选",
+      "price": 4499,
+      "original_price": 4999,
+      "image": "/goods/428_428_79286A7E45BAFD1B6B8D18CE78939547.png",
+      "category_id": 3,
+      "series": "MatePad",
+      "sales": 9231,
+      "rating": 4.8,
+      "stock": 599,
+      "description": "华为MatePad Pro 12.2，生产力平板，轻办公首选。"
+    },
+    {
+      "id": 7,
+      "title": "HUAWEI WATCH 4",
+      "subtitle": "健康监测，运动助手",
+      "price": 2999,
+      "original_price": 3299,
+      "image": "/goods/428_428_162FFD53E0BD9BD021125F5296A50DC2.png",
+      "category_id": 4,
+      "series": "WATCH",
+      "sales": 11561,
+      "rating": 4.9,
+      "stock": 699,
+      "description": "华为WATCH 4，专业健康监测，你的贴心运动助手。"
+    },
+    {
+      "id": 8,
+      "title": "HUAWEI FreeBuds Pro 3",
+      "subtitle": "自适应降噪，沉浸式体验",
+      "price": 1199,
+      "original_price": 1399,
+      "image": "/goods/428_428_1FC1B9C90B41EF17B297D24D07D91C8F.png",
+      "category_id": 5,
+      "series": "FreeBuds",
+      "sales": 25680,
+      "rating": 4.7,
+      "stock": 1200,
+      "description": "华为FreeBuds Pro 3，自适应降噪，沉浸式音频体验。"
+    },
+    {
+      "id": 9,
+      "title": "HUAWEI 无线充电器",
+      "subtitle": "50W超级快充",
+      "price": 199,
+      "original_price": 249,
+      "image": "/goods/428_428_4F0A5425DF2168590152D5FCBB16BBBC.png",
+      "category_id": 6,
+      "series": "配件",
+      "sales": 45680,
+      "rating": 4.6,
+      "stock": 2000,
+      "description": "华为50W无线充电器，超级快充，充电更快更安全。"
+    },
+    {
+      "id": 10,
+      "title": "HUAWEI 原装数据线",
+      "subtitle": "6A快充线",
+      "price": 49,
+      "original_price": 69,
+      "image": "/goods/428_428_5C9316F0B18D28A6532AF0B4703AB166.png",
+      "category_id": 6,
+      "series": "配件",
+      "sales": 89320,
+      "rating": 4.5,
+      "stock": 5000,
+      "description": "华为原装6A数据线，支持66W超级快充。"
+    },
+    {
+      "id": 11,
+      "title": "HUAWEI Mate 70 Pro+",
+      "subtitle": "超高速通信，旗舰巅峰",
+      "price": 10999,
+      "original_price": 11499,
+      "image": "/goods/428_428_6056BC862F8F7936BF7E6B49D79BDACD.png",
+      "category_id": 1,
+      "series": "Mate系列",
+      "sales": 5680,
+      "rating": 4.9,
+      "stock": 200,
+      "description": "华为Mate 70 Pro+，旗舰巅峰之作，体验极致。"
+    },
+    {
+      "id": 12,
+      "title": "HUAWEI Pura 80 Pro",
+      "subtitle": "超感知影像旗舰",
+      "price": 7999,
+      "original_price": 8499,
+      "image": "/goods/428_428_66B24EA82C0CC387673A1547EDAA5EEA.png",
+      "category_id": 1,
+      "series": "P系列",
+      "sales": 9870,
+      "rating": 4.8,
+      "stock": 500,
+      "description": "华为Pura 80 Pro，超感知影像旗舰，摄影大师之选。"
+    },
+    {
+      "id": 13,
+      "title": "HUAWEI nova 16 Pro",
+      "subtitle": "前后双旗舰影像",
+      "price": 3499,
+      "original_price": 3799,
+      "image": "/goods/428_428_7C70DDE725BC44B9469DFE168FEC7B9F.png",
+      "category_id": 1,
+      "series": "nova系列",
+      "sales": 15680,
+      "rating": 4.7,
+      "stock": 800,
+      "description": "华为nova 16 Pro，前后双旗舰影像，自拍更美。"
+    },
+    {
+      "id": 14,
+      "title": "HUAWEI MateBook X Pro",
+      "subtitle": "极致轻薄，商务旗舰",
+      "price": 9999,
+      "original_price": 10499,
+      "image": "/goods/428_428_8DF072FD771B9C8CDB7151498BDB790E.png",
+      "category_id": 2,
+      "series": "MateBook",
+      "sales": 4560,
+      "rating": 4.9,
+      "stock": 300,
+      "description": "华为MateBook X Pro，极致轻薄，商务人士首选。"
+    },
+    {
+      "id": 15,
+      "title": "HUAWEI MatePad 11.5",
+      "subtitle": "高性能平板，学习娱乐",
+      "price": 2999,
+      "original_price": 3299,
+      "image": "/goods/428_428_9043E5A89FE792990783C26085B1012F.png",
+      "category_id": 3,
+      "series": "MatePad",
+      "sales": 12340,
+      "rating": 4.7,
+      "stock": 800,
+      "description": "华为MatePad 11.5，高性能平板，学习娱乐两不误。"
+    },
+    {
+      "id": 16,
+      "title": "HUAWEI WATCH 4 Pro",
+      "subtitle": "专业健康，极致体验",
+      "price": 3999,
+      "original_price": 4299,
+      "image": "/goods/428_428_9A65E63CB09D273F7C620620C06BAFD5.png",
+      "category_id": 4,
+      "series": "WATCH",
+      "sales": 8760,
+      "rating": 4.8,
+      "stock": 500,
+      "description": "华为WATCH 4 Pro，专业健康监测，极致体验。"
+    },
+    {
+      "id": 17,
+      "title": "HUAWEI FreeBuds SE 3",
+      "subtitle": "超长续航，音质出众",
+      "price": 399,
+      "original_price": 499,
+      "image": "/goods/428_428_A9CEA9A28A9060FDE3ABB05B6E16681F.png",
+      "category_id": 5,
+      "series": "FreeBuds",
+      "sales": 35680,
+      "rating": 4.5,
+      "stock": 2000,
+      "description": "华为FreeBuds SE 3，超长续航，音质出众。"
+    },
+    {
+      "id": 18,
+      "title": "HUAWEI 66W超级快充充电器",
+      "subtitle": "极速充电，安全可靠",
+      "price": 169,
+      "original_price": 199,
+      "image": "/goods/428_428_B5B041E8B38A239E354DDB56999A3E34.png",
+      "category_id": 6,
+      "series": "配件",
+      "sales": 32180,
+      "rating": 4.7,
+      "stock": 3000,
+      "description": "华为66W超级快充充电器，极速充电，安全可靠。"
+    },
+    {
+      "id": 19,
+      "title": "HUAWEI 原装耳机",
+      "subtitle": "高品质音效",
+      "price": 69,
+      "original_price": 99,
+      "image": "/goods/428_428_C4B042782A9A5EC8C35131B9A4E131EC.png",
+      "category_id": 5,
+      "series": "配件",
+      "sales": 56780,
+      "rating": 4.4,
+      "stock": 4000,
+      "description": "华为原装耳机，高品质音效体验。"
+    },
+    {
+      "id": 20,
+      "title": "HUAWEI 手机壳",
+      "subtitle": "原装保护壳",
+      "price": 99,
+      "original_price": 129,
+      "image": "/goods/428_428_CF89A2B4E1BB0B768FC2B9FB2B01CB51.png",
+      "category_id": 6,
+      "series": "配件",
+      "sales": 28900,
+      "rating": 4.5,
+      "stock": 3500,
+      "description": "华为原装手机壳，保护你的爱机。"
+    }
+  ],
+  "product_specs": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "label": "处理器",
+      "value": "麒麟9010"
+    },
+    {
+      "id": 2,
+      "product_id": 1,
+      "label": "屏幕",
+      "value": "6.82英寸OLED"
+    },
+    {
+      "id": 3,
+      "product_id": 1,
+      "label": "电池",
+      "value": "5500mAh"
+    },
+    {
+      "id": 4,
+      "product_id": 1,
+      "label": "存储",
+      "value": "256GB/512GB/1TB"
+    },
+    {
+      "id": 5,
+      "product_id": 2,
+      "label": "处理器",
+      "value": "麒麟9010"
+    },
+    {
+      "id": 6,
+      "product_id": 2,
+      "label": "屏幕",
+      "value": "7.2英寸OLED"
+    },
+    {
+      "id": 7,
+      "product_id": 2,
+      "label": "电池",
+      "value": "5500mAh"
+    },
+    {
+      "id": 8,
+      "product_id": 2,
+      "label": "存储",
+      "value": "256GB/512GB/1TB"
+    },
+    {
+      "id": 9,
+      "product_id": 3,
+      "label": "处理器",
+      "value": "麒麟9010"
+    },
+    {
+      "id": 10,
+      "product_id": 3,
+      "label": "屏幕",
+      "value": "6.69英寸OLED"
+    },
+    {
+      "id": 11,
+      "product_id": 3,
+      "label": "电池",
+      "value": "5000mAh"
+    },
+    {
+      "id": 12,
+      "product_id": 3,
+      "label": "存储",
+      "value": "128GB/256GB/512GB"
+    },
+    {
+      "id": 13,
+      "product_id": 4,
+      "label": "处理器",
+      "value": "骁龙7 Gen 3"
+    },
+    {
+      "id": 14,
+      "product_id": 4,
+      "label": "屏幕",
+      "value": "6.7英寸OLED"
+    },
+    {
+      "id": 15,
+      "product_id": 4,
+      "label": "电池",
+      "value": "4500mAh"
+    },
+    {
+      "id": 16,
+      "product_id": 4,
+      "label": "存储",
+      "value": "128GB/256GB"
+    },
+    {
+      "id": 17,
+      "product_id": 5,
+      "label": "处理器",
+      "value": "i7-13700H"
+    },
+    {
+      "id": 18,
+      "product_id": 5,
+      "label": "屏幕",
+      "value": "16英寸3.2K触控屏"
+    },
+    {
+      "id": 19,
+      "product_id": 5,
+      "label": "内存",
+      "value": "16GB/32GB"
+    },
+    {
+      "id": 20,
+      "product_id": 5,
+      "label": "存储",
+      "value": "512GB/1TB"
+    },
+    {
+      "id": 21,
+      "product_id": 6,
+      "label": "处理器",
+      "value": "麒麟9010"
+    },
+    {
+      "id": 22,
+      "product_id": 6,
+      "label": "屏幕",
+      "value": "12.2英寸OLED"
+    },
+    {
+      "id": 23,
+      "product_id": 6,
+      "label": "内存",
+      "value": "8GB/12GB"
+    },
+    {
+      "id": 24,
+      "product_id": 6,
+      "label": "存储",
+      "value": "128GB/256GB"
+    },
+    {
+      "id": 25,
+      "product_id": 7,
+      "label": "系统",
+      "value": "HarmonyOS 4.0"
+    },
+    {
+      "id": 26,
+      "product_id": 7,
+      "label": "屏幕",
+      "value": "1.43英寸AMOLED"
+    },
+    {
+      "id": 27,
+      "product_id": 7,
+      "label": "续航",
+      "value": "14天"
+    },
+    {
+      "id": 28,
+      "product_id": 7,
+      "label": "防水",
+      "value": "5ATM"
+    },
+    {
+      "id": 29,
+      "product_id": 8,
+      "label": "降噪",
+      "value": "自适应降噪"
+    },
+    {
+      "id": 30,
+      "product_id": 8,
+      "label": "续航",
+      "value": "40小时"
+    },
+    {
+      "id": 31,
+      "product_id": 8,
+      "label": "充电",
+      "value": "快充10分钟听3小时"
+    },
+    {
+      "id": 32,
+      "product_id": 8,
+      "label": "防水",
+      "value": "IP54"
+    },
+    {
+      "id": 33,
+      "product_id": 11,
+      "label": "处理器",
+      "value": "麒麟9010"
+    },
+    {
+      "id": 34,
+      "product_id": 11,
+      "label": "屏幕",
+      "value": "7.2英寸OLED"
+    },
+    {
+      "id": 35,
+      "product_id": 11,
+      "label": "电池",
+      "value": "5500mAh"
+    },
+    {
+      "id": 36,
+      "product_id": 11,
+      "label": "存储",
+      "value": "512GB/1TB"
+    },
+    {
+      "id": 37,
+      "product_id": 12,
+      "label": "处理器",
+      "value": "麒麟9010"
+    },
+    {
+      "id": 38,
+      "product_id": 12,
+      "label": "屏幕",
+      "value": "6.8英寸OLED"
+    },
+    {
+      "id": 39,
+      "product_id": 12,
+      "label": "电池",
+      "value": "5000mAh"
+    },
+    {
+      "id": 40,
+      "product_id": 12,
+      "label": "存储",
+      "value": "256GB/512GB/1TB"
+    },
+    {
+      "id": 41,
+      "product_id": 14,
+      "label": "处理器",
+      "value": "i7-1360P"
+    },
+    {
+      "id": 42,
+      "product_id": 14,
+      "label": "屏幕",
+      "value": "14.2英寸3.1K触控屏"
+    },
+    {
+      "id": 43,
+      "product_id": 14,
+      "label": "内存",
+      "value": "16GB/32GB"
+    },
+    {
+      "id": 44,
+      "product_id": 14,
+      "label": "存储",
+      "value": "512GB/1TB"
+    },
+    {
+      "id": 45,
+      "product_id": 16,
+      "label": "系统",
+      "value": "HarmonyOS 4.0"
+    },
+    {
+      "id": 46,
+      "product_id": 16,
+      "label": "屏幕",
+      "value": "1.5英寸AMOLED"
+    },
+    {
+      "id": 47,
+      "product_id": 16,
+      "label": "续航",
+      "value": "14天"
+    },
+    {
+      "id": 48,
+      "product_id": 16,
+      "label": "防水",
+      "value": "5ATM"
+    }
+  ],
+  "product_colors": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "color": "曜石黑"
+    },
+    {
+      "id": 2,
+      "product_id": 1,
+      "color": "白沙银"
+    },
+    {
+      "id": 3,
+      "product_id": 1,
+      "color": "霞光红"
+    },
+    {
+      "id": 4,
+      "product_id": 1,
+      "color": "雅川青"
+    },
+    {
+      "id": 5,
+      "product_id": 2,
+      "color": "曜石黑"
+    },
+    {
+      "id": 6,
+      "product_id": 2,
+      "color": "白沙银"
+    },
+    {
+      "id": 7,
+      "product_id": 2,
+      "color": "霞光红"
+    },
+    {
+      "id": 8,
+      "product_id": 3,
+      "color": "羽砂黑"
+    },
+    {
+      "id": 9,
+      "product_id": 3,
+      "color": "羽砂白"
+    },
+    {
+      "id": 10,
+      "product_id": 3,
+      "color": "冰晶蓝"
+    },
+    {
+      "id": 11,
+      "product_id": 3,
+      "color": "樱花粉"
+    },
+    {
+      "id": 12,
+      "product_id": 4,
+      "color": "曜石黑"
+    },
+    {
+      "id": 13,
+      "product_id": 4,
+      "color": "珍珠白"
+    },
+    {
+      "id": 14,
+      "product_id": 4,
+      "color": "普罗旺斯紫"
+    },
+    {
+      "id": 15,
+      "product_id": 5,
+      "color": "深空灰"
+    },
+    {
+      "id": 16,
+      "product_id": 5,
+      "color": "皓月银"
+    },
+    {
+      "id": 17,
+      "product_id": 6,
+      "color": "深空灰"
+    },
+    {
+      "id": 18,
+      "product_id": 6,
+      "color": "雪域白"
+    },
+    {
+      "id": 19,
+      "product_id": 7,
+      "color": "幻夜黑"
+    },
+    {
+      "id": 20,
+      "product_id": 7,
+      "color": "星光金"
+    },
+    {
+      "id": 21,
+      "product_id": 8,
+      "color": "陶瓷白"
+    },
+    {
+      "id": 22,
+      "product_id": 8,
+      "color": "星际黑"
+    },
+    {
+      "id": 23,
+      "product_id": 8,
+      "color": "晨曦金"
+    },
+    {
+      "id": 24,
+      "product_id": 11,
+      "color": "曜石黑"
+    },
+    {
+      "id": 25,
+      "product_id": 11,
+      "color": "白沙银"
+    },
+    {
+      "id": 26,
+      "product_id": 12,
+      "color": "羽砂黑"
+    },
+    {
+      "id": 27,
+      "product_id": 12,
+      "color": "羽砂白"
+    },
+    {
+      "id": 28,
+      "product_id": 13,
+      "color": "曜石黑"
+    },
+    {
+      "id": 29,
+      "product_id": 13,
+      "color": "珍珠白"
+    },
+    {
+      "id": 30,
+      "product_id": 14,
+      "color": "深空灰"
+    },
+    {
+      "id": 31,
+      "product_id": 14,
+      "color": "皓月银"
+    },
+    {
+      "id": 32,
+      "product_id": 15,
+      "color": "深空灰"
+    },
+    {
+      "id": 33,
+      "product_id": 15,
+      "color": "雪域白"
+    },
+    {
+      "id": 34,
+      "product_id": 16,
+      "color": "幻夜黑"
+    },
+    {
+      "id": 35,
+      "product_id": 16,
+      "color": "星光金"
+    },
+    {
+      "id": 36,
+      "product_id": 17,
+      "color": "陶瓷白"
+    },
+    {
+      "id": 37,
+      "product_id": 17,
+      "color": "星际黑"
+    },
+    {
+      "id": 38,
+      "product_id": 18,
+      "color": "白色"
+    },
+    {
+      "id": 39,
+      "product_id": 18,
+      "color": "黑色"
+    },
+    {
+      "id": 40,
+      "product_id": 19,
+      "color": "白色"
+    },
+    {
+      "id": 41,
+      "product_id": 19,
+      "color": "黑色"
+    },
+    {
+      "id": 42,
+      "product_id": 20,
+      "color": "曜石黑"
+    },
+    {
+      "id": 43,
+      "product_id": 20,
+      "color": "白沙银"
+    }
+  ],
+  "product_tags": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "tag": "新品"
+    },
+    {
+      "id": 2,
+      "product_id": 1,
+      "tag": "旗舰"
+    },
+    {
+      "id": 3,
+      "product_id": 2,
+      "tag": "新品"
+    },
+    {
+      "id": 4,
+      "product_id": 2,
+      "tag": "旗舰"
+    },
+    {
+      "id": 5,
+      "product_id": 2,
+      "tag": "卫星通话"
+    },
+    {
+      "id": 6,
+      "product_id": 3,
+      "tag": "新品"
+    },
+    {
+      "id": 7,
+      "product_id": 3,
+      "tag": "影像旗舰"
+    },
+    {
+      "id": 8,
+      "product_id": 4,
+      "tag": "新品"
+    },
+    {
+      "id": 9,
+      "product_id": 4,
+      "tag": "自拍神器"
+    },
+    {
+      "id": 10,
+      "product_id": 5,
+      "tag": "办公首选"
+    },
+    {
+      "id": 11,
+      "product_id": 5,
+      "tag": "轻薄便携"
+    },
+    {
+      "id": 12,
+      "product_id": 6,
+      "tag": "生产力"
+    },
+    {
+      "id": 13,
+      "product_id": 7,
+      "tag": "健康监测"
+    },
+    {
+      "id": 14,
+      "product_id": 7,
+      "tag": "运动助手"
+    },
+    {
+      "id": 15,
+      "product_id": 8,
+      "tag": "降噪"
+    },
+    {
+      "id": 16,
+      "product_id": 8,
+      "tag": "沉浸式"
+    },
+    {
+      "id": 17,
+      "product_id": 11,
+      "tag": "旗舰"
+    },
+    {
+      "id": 18,
+      "product_id": 11,
+      "tag": "顶级"
+    },
+    {
+      "id": 19,
+      "product_id": 12,
+      "tag": "新品"
+    },
+    {
+      "id": 20,
+      "product_id": 12,
+      "tag": "影像"
+    },
+    {
+      "id": 21,
+      "product_id": 14,
+      "tag": "商务"
+    },
+    {
+      "id": 22,
+      "product_id": 14,
+      "tag": "轻薄"
+    },
+    {
+      "id": 23,
+      "product_id": 16,
+      "tag": "专业"
+    },
+    {
+      "id": 24,
+      "product_id": 16,
+      "tag": "高端"
+    }
+  ],
+  "carts": [
+    {
+      "id": 1781745780511,
+      "user_id": 1781741297735,
+      "product_id": 7,
+      "quantity": 1,
+      "selected": true
+    },
+    {
+      "id": 1781745789229,
+      "user_id": 1781741297735,
+      "product_id": 10,
+      "quantity": 1,
+      "selected": true
+    }
+  ],
+  "orders": [
+    {
+      "id": 1781743263370,
+      "user_id": 1781743263240,
+      "address_id": 1781743263360,
+      "status": "pending",
+      "total_amount": 6999,
+      "created_at": "2026-06-18T00:41:03.370Z"
+    },
+    {
+      "id": 1781743585584,
+      "user_id": 1781741297735,
+      "address_id": 1781743576858,
+      "status": "received",
+      "total_amount": 13998,
+      "created_at": "2026-06-18T00:46:25.584Z"
+    },
+    {
+      "id": 1781744412223,
+      "user_id": 1781741297735,
+      "address_id": 1781743576858,
+      "status": "received",
+      "total_amount": 6999,
+      "created_at": "2026-06-18T01:00:12.223Z"
+    },
+    {
+      "id": 1781744502709,
+      "user_id": 1781741297735,
+      "address_id": 1781743576858,
+      "status": "paid",
+      "total_amount": 13998,
+      "created_at": "2026-06-18T01:01:42.709Z"
+    },
+    {
+      "id": 1781745222482,
+      "user_id": 1781741297735,
+      "address_id": 1781743576858,
+      "status": "received",
+      "total_amount": 13998,
+      "created_at": "2026-06-18T01:13:42.482Z"
+    },
+    {
+      "id": 1781745254672,
+      "user_id": 1781741297735,
+      "address_id": 1781743576858,
+      "status": "received",
+      "total_amount": 4499,
+      "created_at": "2026-06-18T01:14:14.672Z"
+    },
+    {
+      "id": 1781745275577,
+      "user_id": 1781741297735,
+      "address_id": 1781743576858,
+      "status": "received",
+      "total_amount": 2999,
+      "created_at": "2026-06-18T01:14:35.577Z"
+    },
+    {
+      "id": 1781745354621,
+      "user_id": 1781741297735,
+      "address_id": 1781743576858,
+      "status": "received",
+      "total_amount": 5999,
+      "created_at": "2026-06-18T01:15:54.621Z"
+    },
+    {
+      "id": 1781745466000,
+      "user_id": 1781741297735,
+      "address_id": 1781743576858,
+      "status": "received",
+      "total_amount": 8999,
+      "created_at": "2026-06-18T01:17:46.000Z"
+    },
+    {
+      "id": 1781750000001,
+      "user_id": 1,
+      "address_id": 1781750000000,
+      "status": "pending",
+      "total_amount": 10999,
+      "created_at": "2026-06-18T09:00:00.000Z"
+    },
+    {
+      "id": 1781750000002,
+      "user_id": 1,
+      "address_id": 1781750000000,
+      "status": "paid",
+      "total_amount": 7999,
+      "created_at": "2026-06-18T09:30:00.000Z"
+    },
+    {
+      "id": 1781750000003,
+      "user_id": 1,
+      "address_id": 1781750000000,
+      "status": "received",
+      "total_amount": 2999,
+      "created_at": "2026-06-18T10:00:00.000Z"
+    },
+    {
+      "id": 1781748584970,
+      "user_id": 1,
+      "address_id": 1781750000000,
+      "status": "pending",
+      "total_amount": 5999,
+      "created_at": "2026-06-18T02:09:44.970Z"
+    }
+  ],
+  "order_items": [
+    {
+      "id": 1781743263370,
+      "order_id": 1781743263370,
+      "product_id": 1,
+      "quantity": 1,
+      "price": 6999
+    },
+    {
+      "id": 1781743585584,
+      "order_id": 1781743585584,
+      "product_id": 1,
+      "quantity": 2,
+      "price": 6999
+    },
+    {
+      "id": 1781744412223,
+      "order_id": 1781744412223,
+      "product_id": 1,
+      "quantity": 1,
+      "price": 6999
+    },
+    {
+      "id": 1781744502709,
+      "order_id": 1781744502709,
+      "product_id": 1,
+      "quantity": 2,
+      "price": 6999
+    },
+    {
+      "id": 1781745222482,
+      "order_id": 1781745222482,
+      "product_id": 1,
+      "quantity": 2,
+      "price": 6999
+    },
+    {
+      "id": 1781745254672,
+      "order_id": 1781745254672,
+      "product_id": 6,
+      "quantity": 1,
+      "price": 4499
+    },
+    {
+      "id": 1781745275577,
+      "order_id": 1781745275577,
+      "product_id": 7,
+      "quantity": 1,
+      "price": 2999
+    },
+    {
+      "id": 1781745354621,
+      "order_id": 1781745354621,
+      "product_id": 3,
+      "quantity": 1,
+      "price": 5999
+    },
+    {
+      "id": 1781745466000,
+      "order_id": 1781745466000,
+      "product_id": 2,
+      "quantity": 1,
+      "price": 8999
+    },
+    {
+      "id": 1781750000001,
+      "order_id": 1781750000001,
+      "product_id": 11,
+      "quantity": 1,
+      "price": 10999
+    },
+    {
+      "id": 1781750000002,
+      "order_id": 1781750000002,
+      "product_id": 14,
+      "quantity": 1,
+      "price": 7999
+    },
+    {
+      "id": 1781750000003,
+      "order_id": 1781750000003,
+      "product_id": 7,
+      "quantity": 1,
+      "price": 2999
+    },
+    {
+      "id": 1781748584970,
+      "order_id": 1781748584970,
+      "product_id": 3,
+      "quantity": 1,
+      "price": 5999
+    }
+  ],
+  "addresses": [
+    {
+      "id": 1781743263360,
+      "user_id": 1781743263240,
+      "name": "张三",
+      "phone": "13800138000",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "detail": "科技园",
+      "is_default": true
+    },
+    {
+      "id": 1781743576858,
+      "user_id": 1781741297735,
+      "name": "11",
+      "phone": "11",
+      "province": "11",
+      "city": "11",
+      "district": "11",
+      "detail": "11",
+      "is_default": false
+    },
+    {
+      "id": 1781750000000,
+      "user_id": 1,
+      "name": "管理员",
+      "phone": "13900139000",
+      "province": "北京市",
+      "city": "北京市",
+      "district": "海淀区",
+      "detail": "中关村科技园",
+      "is_default": true
+    },
+    {
+      "id": 1781748579128,
+      "user_id": 1,
+      "name": "12",
+      "phone": "22",
+      "province": "22",
+      "city": "22",
+      "district": "22",
+      "detail": "22",
+      "is_default": false
+    }
+  ],
+  "coupons": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "name": "新人专享",
+      "discount": 100,
+      "min_amount": 500,
+      "expire_date": "2026-12-31",
+      "used": false
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "name": "满减优惠",
+      "discount": 50,
+      "min_amount": 200,
+      "expire_date": "2026-12-31",
+      "used": false
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "name": "会员折扣",
+      "discount": 200,
+      "min_amount": 1000,
+      "expire_date": "2026-12-31",
+      "used": false
+    },
+    {
+      "id": 4,
+      "user_id": 1781741297735,
+      "name": "新人专享",
+      "discount": 100,
+      "min_amount": 500,
+      "expire_date": "2026-12-31",
+      "used": false
+    },
+    {
+      "id": 5,
+      "user_id": 1781741297735,
+      "name": "满减优惠",
+      "discount": 50,
+      "min_amount": 200,
+      "expire_date": "2026-12-31",
+      "used": false
+    }
+  ],
+  "favorites": [
+    {
+      "id": 1781743548918,
+      "user_id": 1781741297735,
+      "product_id": 1,
+      "created_at": "2026-06-18T00:45:48.918Z"
+    },
+    {
+      "id": 1781745320468,
+      "user_id": 1781741297735,
+      "product_id": 6,
+      "created_at": "2026-06-18T01:15:20.468Z"
+    },
+    {
+      "id": 1781750000001,
+      "user_id": 1,
+      "product_id": 11,
+      "created_at": "2026-06-18T09:00:00.000Z"
+    },
+    {
+      "id": 1781750000002,
+      "user_id": 1,
+      "product_id": 14,
+      "created_at": "2026-06-18T09:30:00.000Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "order_id": 1781750000003,
+      "product_id": 7,
+      "rating": 5,
+      "content": "非常满意，物流很快，品质保证！",
+      "created_at": "2026-06-18T10:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1781741297735,
+      "order_id": 1781745354621,
+      "product_id": 3,
+      "rating": 5,
+      "content": "手机拍照效果很好，系统流畅！",
+      "created_at": "2026-06-18T02:00:00.000Z"
+    }
+  ]
+}
